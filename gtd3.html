@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>React Miniproject</title>
+    <link rel="stylesheet" href="gtd3.css" />
+  </head>
+  <body>
+    <h1 class="title">Todo List</h1>
+    <div class="card">
+      <h2>Add New Task</h2>
+      <input type="text" placeholder="Task Name" />
+      <textarea placeholder="Task Description"></textarea>
+      <div class="date-row">
+        <label>Due Date:</label>
+        <input type="text" value="01/15/2026" />
+      </div>
+      <div class="status">
+        <label>
+          <input type="radio" name="status" checked />
+          Not Started
+        </label>
+        <label>
+          <input type="radio" name="status" />
+          In Progress
+        </label>
+        <label>
+          <input type="radio" name="status" />
+          Completed
+        </label>
+      </div>
+      <button class="button">Add Task</button>
+    </div>
+    <div class="filter">
+      <h2>Filter Tasks</h2>
+      <label><input type="checkbox" checked /> Not Started</label>
+      <label><input type="checkbox" checked /> In Progress</label>
+      <label><input type="checkbox" checked /> Completed</label>
+    </div>
+    <button class="buttonn">Back to Main Page</button>
+  </body>
+</html>
